@@ -1,0 +1,7 @@
+{
+  "name": "Task Management - AWS Cloud Native",
+  "description": "A high-performance task management suite optimized for AWS, featuring .NET 8 microservices, DynamoDB NoSQL storage, and a robust CI/CD deployment guide for AWS ECS and S3.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
